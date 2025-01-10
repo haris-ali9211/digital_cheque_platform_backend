@@ -22,9 +22,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy the application code
 COPY . .
 
-# Set environment variables for Google Cloud
-ENV GOOGLE_APPLICATION_CREDENTIALS="./data/keys/street-view-test-428212-4756b88d3ef8.json"
-
 # Expose the port FastAPI will run on
 EXPOSE 8000
 
