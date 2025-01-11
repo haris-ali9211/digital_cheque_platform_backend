@@ -4,3 +4,4 @@ __pycache__/
 .env
 .git
 app/data/images/
+app/models
